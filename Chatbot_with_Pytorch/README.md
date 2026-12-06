@@ -220,7 +220,7 @@ To train the chatbot for customer support, medical inquiries, e-commerce, or per
     "Show me contact details"
   ],
   "responses": [
-    "You can connect with Sandeep Raj via GitHub at https://github.com/Rahulchaube1!"
+
   ]
 }
 ```
@@ -229,8 +229,4 @@ To train the chatbot for customer support, medical inquiries, e-commerce, or per
 
 ---
 
-## 👤 Author & License
 
-- **Architect & Lead Developer**: **Sandeep Raj**
-- **Repository**: [https://github.com/Rahulchaube1/Chatbot_with_Pytorch](https://github.com/Rahulchaube1/Chatbot_with_Pytorch)
-- **License**: Licensed under the [MIT License](LICENSE).
